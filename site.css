@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    background: #0a0a0a;
+    color: #c7bccc;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a, #1a0033, #000);
+}
+
+
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+    margin: 0 auto;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+  text-shadow: 0 0 10px #eaeaea;
+}
+
+.hero, header {
+  box-shadow: 0 0 20px rgba(0, 234, 255, 0.2);
+}
+
+.logo {
+  width: 60px; 
+  height: auto;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  height: 100vh;
+  background: linear-gradient(to left, #18126b, #381664)
+}
+
+.services-text{
+    text-decoration-color: #000;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text p{
+  margin-bottom: 15px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.hero-text h3 {
+  margin-top: 20px;
+  color: #6b79d4;
+}
+
+.hero-text ul{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding-left: 20px;
+}
+
+.hero-text li{
+    margin-bottom: 5px;
+}
+
+.hero-image img {
+  width: 600px;
+  height: 600px;
+  max-width: 100%;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1s ease forwards;
+  box-shadow: #1a0033;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 60px 40px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .services {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    margin-top: 20px;
+  }
+}/*ficar bom no celular*/
